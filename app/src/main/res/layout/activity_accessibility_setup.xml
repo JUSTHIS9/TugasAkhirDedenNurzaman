@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- JUDUL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan Aksesibilitas"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sesuaikan pengalaman bermain sesuai kebutuhanmu"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ── PRESET CEPAT ── -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Preset Cepat" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="#333" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <Button android:id="@+id/btn_preset_netra"   android:layout_width="0dp"
+                android:layout_height="44dp" android:layout_weight="1" android:text="Netra"
+                android:textSize="12sp" android:background="@drawable/bg_button_secondary"
+                android:textColor="@android:color/white" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_preset_rungu"   android:layout_width="0dp"
+                android:layout_height="44dp" android:layout_weight="1" android:text="Rungu"
+                android:textSize="12sp" android:background="@drawable/bg_button_secondary"
+                android:textColor="@android:color/white" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_preset_daksa"   android:layout_width="0dp"
+                android:layout_height="44dp" android:layout_weight="1" android:text="Daksa"
+                android:textSize="12sp" android:background="@drawable/bg_button_secondary"
+                android:textColor="@android:color/white" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_preset_grahita" android:layout_width="0dp"
+                android:layout_height="44dp" android:layout_weight="1" android:text="Grahita"
+                android:textSize="12sp" android:background="@drawable/bg_button_secondary"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+        <!-- ── FITUR 1: TTS (Tunanetra) ── -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Fitur 1 — Text-to-Speech" android:textSize="15sp"
+                    android:textStyle="bold" android:textColor="#3F51B5"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Soal dan pilihan jawaban dibacakan otomatis (untuk Tunanetra)"
+                    android:textSize="13sp" android:textColor="#666" android:layout_marginBottom="8dp"/>
+                <Switch android:id="@+id/sw_tts" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Aktifkan TTS"
+                    android:textSize="15sp" android:contentDescription="Toggle text to speech"/>
+                <Switch android:id="@+id/sw_high_contrast" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Mode High Contrast"
+                    android:textSize="15sp" android:layout_marginTop="8dp"/>
+                <Switch android:id="@+id/sw_haptic" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Feedback Getaran (Haptic)"
+                    android:textSize="15sp" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── FITUR 2: SUBTITLE (Tunarungu) ── -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Fitur 2 — Mode Visual &amp; Subtitle"
+                    android:textSize="15sp" android:textStyle="bold" android:textColor="#E91E63"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Semua feedback ditampilkan secara visual, tanpa bergantung suara (Tunarungu)"
+                    android:textSize="13sp" android:textColor="#666" android:layout_marginBottom="8dp"/>
+                <Switch android:id="@+id/sw_subtitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Aktifkan Mode Subtitle Visual"
+                    android:textSize="15sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── FITUR 3: SCAN MODE (Tunadaksa) ── -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Fitur 3 — Mode Scan (1 Tombol)"
+                    android:textSize="15sp" android:textStyle="bold" android:textColor="#FF9800"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Pilihan disorot bergantian, cukup tap layar untuk memilih (Tunadaksa)"
+                    android:textSize="13sp" android:textColor="#666" android:layout_marginBottom="8dp"/>
+                <Switch android:id="@+id/sw_scan_mode" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Aktifkan Mode Scan Otomatis"
+                    android:textSize="15sp"/>
+                <Switch android:id="@+id/sw_no_timer" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Nonaktifkan Timer (tanpa batas waktu)"
+                    android:textSize="15sp" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── FITUR 4: EASY MODE (Tunagrahita) ── -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Fitur 4 — Mode Kognitif Sederhana"
+                    android:textSize="15sp" android:textStyle="bold" android:textColor="#4CAF50"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Hanya 2 pilihan jawaban + emoji visual + soal lebih sedikit (Tunagrahita)"
+                    android:textSize="13sp" android:textColor="#666" android:layout_marginBottom="8dp"/>
+                <Switch android:id="@+id/sw_easy_mode" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Aktifkan Mode Mudah (2 Pilihan)"
+                    android:textSize="15sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── FITUR 5: FONT SIZE (Universal) ── -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="20dp"
+            app:cardCornerRadius="12dp" app:cardElevation="3dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Fitur 5 — Kustomisasi Tampilan"
+                    android:textSize="15sp" android:textStyle="bold" android:textColor="#9C27B0"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Atur ukuran teks sesuai kebutuhan penglihatan"
+                    android:textSize="13sp" android:textColor="#666" android:layout_marginBottom="12dp"/>
+                <RadioGroup android:id="@+id/rg_font_size" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="horizontal">
+                    <RadioButton android:id="@+id/rb_font_s"  android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="S" android:textSize="14sp"/>
+                    <RadioButton android:id="@+id/rb_font_m"  android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="M" android:textSize="16sp" android:checked="true"/>
+                    <RadioButton android:id="@+id/rb_font_l"  android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="L" android:textSize="18sp"/>
+                    <RadioButton android:id="@+id/rb_font_xl" android:layout_width="0dp"
+                        android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="XL" android:textSize="22sp"/>
+                </RadioGroup>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tombol Selesai -->
+        <Button android:id="@+id/btn_done" android:layout_width="match_parent"
+            android:layout_height="60dp" android:text="Simpan &amp; Mulai"
+            android:textSize="18sp" android:textStyle="bold"
+            android:background="@drawable/bg_button_primary"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="32dp"
+            android:contentDescription="Simpan pengaturan dan mulai bermain"/>
+
+    </LinearLayout>
+</ScrollView>
